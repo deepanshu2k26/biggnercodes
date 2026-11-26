@@ -1,0 +1,37 @@
+#include <stdio.h>
+int main() {
+ int n;
+    printf("ENTER YOUR NUMBER=");
+    scanf("%d",&n);
+
+    if(n==1)
+    {
+        printf("NUMBER IS NEITHER PRIME NOR COMPOSITE");
+    }
+    else if(n==2)
+    {
+        printf("NUMBER IS PRIME");
+    }
+    else if(n==4)
+    {
+        printf("NUMBER IS COMPOSITE");
+    }
+    else
+    {
+        for(int i=3;i<n;i++)
+            {
+             if(n%i==0)
+             {
+                 printf("NUMBER IS COMPOSITE");
+                 break;
+             }
+            else
+             {
+                printf("NUMBER IS PRIME");
+                 break;
+             }
+            }
+    }
+
+    return 0;
+}
